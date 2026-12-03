@@ -39,12 +39,78 @@ I'm a **Full Stack Developer** who builds complete, end-to-end web products from
 
 ## 🧰 The Stack I Master
 
-| Category | Technologies & Documentation *(Click any icon)* |
-| :--- | :--- |
-| **🖥️ Backend** | <a href="https://nodejs.org/en/docs" target="_blank" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="40" alt="Node.js" /></a> <a href="https://expressjs.com/" target="_blank" title="Express.js"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="40" alt="Express.js" /></a> <a href="https://docs.nestjs.com/" target="_blank" title="NestJS"><img src="https://skillicons.dev/icons?i=nestjs&theme=dark" width="40" alt="NestJS" /></a> <a href="https://www.typescriptlang.org/docs/" target="_blank" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="40" alt="TypeScript" /></a> |
-| **🎨 Frontend** | <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" title="HTML5"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="40" alt="HTML5" /></a> <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" title="CSS3"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="40" alt="CSS3" /></a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" title="JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="40" alt="JavaScript" /></a> <a href="https://react.dev/" target="_blank" title="React"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="40" alt="React" /></a> <a href="https://nextjs.org/docs" target="_blank" title="Next.js"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="40" alt="Next.js" /></a> <a href="https://tailwindcss.com/docs" target="_blank" title="Tailwind CSS"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="40" alt="Tailwind CSS" /></a> |
-| **🗄️ Databases** | <a href="https://www.mongodb.com/docs/" target="_blank" title="MongoDB"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="40" alt="MongoDB" /></a> <a href="https://dev.mysql.com/doc/" target="_blank" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="40" alt="MySQL" /></a> <a href="https://www.postgresql.org/docs/" target="_blank" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="40" alt="PostgreSQL" /></a> |
-| **🔧 Tools & DevOps** | <a href="https://git-scm.com/doc" target="_blank" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="40" alt="Git" /></a> <a href="https://docs.github.com/" target="_blank" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="40" alt="GitHub" /></a> <a href="https://code.visualstudio.com/docs" target="_blank" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="40" alt="VS Code" /></a> <a href="https://learning.postman.com/docs/" target="_blank" title="Postman"><img src="https://skillicons.dev/icons?i=postman&theme=dark" width="40" alt="Postman" /></a> <a href="https://docs.docker.com/" target="_blank" title="Docker"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="40" alt="Docker" /></a> |
+<table>
+  <tr>
+    <td valign="middle">
+      <table>
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th>Technologies <i>(Click any icon)</i></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>🖥️ Backend</b></td>
+            <td>
+              <a href="https://nodejs.org/en/docs" target="_blank" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="36" alt="Node.js" /></a>
+              <a href="https://expressjs.com/" target="_blank" title="Express.js"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="36" alt="Express.js" /></a>
+              <a href="https://docs.nestjs.com/" target="_blank" title="NestJS"><img src="https://skillicons.dev/icons?i=nestjs&theme=dark" width="36" alt="NestJS" /></a>
+              <a href="https://www.typescriptlang.org/docs/" target="_blank" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="36" alt="TypeScript" /></a>
+            </td>
+          </tr>
+          <tr>
+            <td><b>🎨 Frontend</b></td>
+            <td>
+              <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" title="HTML5"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="36" alt="HTML5" /></a>
+              <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" title="CSS3"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="36" alt="CSS3" /></a>
+              <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" title="JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="36" alt="JavaScript" /></a>
+              <a href="https://react.dev/" target="_blank" title="React"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="36" alt="React" /></a>
+              <a href="https://nextjs.org/docs" target="_blank" title="Next.js"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="36" alt="Next.js" /></a>
+              <a href="https://tailwindcss.com/docs" target="_blank" title="Tailwind CSS"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="36" alt="Tailwind CSS" /></a>
+            </td>
+          </tr>
+          <tr>
+            <td><b>🗄️ Databases</b></td>
+            <td>
+              <a href="https://www.mongodb.com/docs/" target="_blank" title="MongoDB"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="36" alt="MongoDB" /></a>
+              <a href="https://dev.mysql.com/doc/" target="_blank" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="36" alt="MySQL" /></a>
+              <a href="https://www.postgresql.org/docs/" target="_blank" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="36" alt="PostgreSQL" /></a>
+            </td>
+          </tr>
+          <tr>
+            <td><b>🔧 Tools</b></td>
+            <td>
+              <a href="https://git-scm.com/doc" target="_blank" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="36" alt="Git" /></a>
+              <a href="https://docs.github.com/" target="_blank" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="36" alt="GitHub" /></a>
+              <a href="https://code.visualstudio.com/docs" target="_blank" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="36" alt="VS Code" /></a>
+              <a href="https://learning.postman.com/docs/" target="_blank" title="Postman"><img src="https://skillicons.dev/icons?i=postman&theme=dark" width="36" alt="Postman" /></a>
+              <a href="https://docs.docker.com/" target="_blank" title="Docker"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="36" alt="Docker" /></a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </td>
+    <td valign="middle">
+      <table>
+        <thead>
+          <tr>
+            <th align="left">🔴 🟡 🟢 &nbsp; <code>skills.js</code></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <a href="https://git.io/typing-svg">
+                <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2200&pause=1000&color=38BDF8&multiline=true&width=330&height=185&lines=const+skills+%3D+%5B;++%22Backend%22%2C+%22Frontend%22%2C;++%22Databases%22%2C+%22DevOps%22;%5D;%2F%2F+Always+learning+new+things;while+(coding)+%7B;++skills.push(newSkill());%7D" width="330" alt="Animated skills array code" />
+              </a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </td>
+  </tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4F46E5,100:06B6D4&height=2" alt="" width="100%" />
 
