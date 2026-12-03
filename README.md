@@ -36,16 +36,6 @@ I'm a **Full Stack Developer** who builds complete, end-to-end web products from
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4F46E5,100:06B6D4&height=2" alt="" width="100%" />
 
-## 💎 What I Do
-
-| ⚙️ **Backend & APIs** | 🎨 **Modern Interfaces** |
-| :--- | :--- |
-| Architecting secure, scalable REST APIs with clean business logic and solid authentication. | Crafting fast, responsive, and intuitive user interfaces that work seamlessly across devices. |
-| **🗄️ Database Engineering** | **🚢 Deployment & Workflow** |
-| Designing normalized SQL schemas and flexible NoSQL data models built for performance. | Containerizing applications and taking projects smoothly from local dev to live production. |
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4F46E5,100:06B6D4&height=2" alt="" width="100%" />
-
 ## 🧰 The Stack I Master
 
 <table>
@@ -124,14 +114,6 @@ I'm a **Full Stack Developer** who builds complete, end-to-end web products from
     </td>
   </tr>
 </table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4F46E5,100:06B6D4&height=2" alt="" width="100%" />
-
-## 🧭 How I Work
-
-| 📘 **1. Learn Deeply** | 🔨 **2. Build for Real** | 🚢 **3. Ship & Iterate** |
-| :--- | :--- | :--- |
-| Understand *why* every tool exists before using it. | Turn every concept into a working, tested project. | Deploy to production, monitor, and keep improving. |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4F46E5,100:06B6D4&height=2" alt="" width="100%" />
 
