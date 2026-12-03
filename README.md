@@ -88,6 +88,10 @@ I'm a **Full Stack Developer** who builds complete, end-to-end web products from
               <a href="https://docs.docker.com/" target="_blank" title="Docker"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="36" alt="Docker" /></a>
             </td>
           </tr>
+          <tr>
+            <td><b>🌱 Learning</b></td>
+            <td><i>Always exploring new technologies...</i></td>
+          </tr>
         </tbody>
       </table>
     </td>
@@ -102,7 +106,7 @@ I'm a **Full Stack Developer** who builds complete, end-to-end web products from
           <tr>
             <td>
               <a href="https://git.io/typing-svg">
-                <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=13&duration=1500&pause=1200&color=4ADE80&multiline=true&width=390&height=175&lines=const+skills+%3D+%5B;++%7B+backend%3A+%5B%22Node%22%2C+%22Express%22%2C+%22Nest%22%2C+%22TS%22%5D+%7D%2C;++%7B+frontend%3A+%5B%22React%22%2C+%22Next%22%2C+%22JS%22%2C+%22CSS%22%5D+%7D%2C;++%7B+database%3A+%5B%22MongoDB%22%2C+%22MySQL%22%2C+%22Postgres%22%5D+%7D%2C;++%7B+tools%3A+%5B%22Git%22%2C+%22GitHub%22%2C+%22Docker%22%2C+%22Postman%22%5D+%7D;%5D;skills.push(newSkill())+%7C" width="390" alt="Animated skills array code" />
+                <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=13&duration=1000&pause=0&color=39FF14&multiline=true&width=425&height=230&lines=const+skills+%3D+%5B;++%7B+backend%3A+%5B%22Node%22%2C+%22Express%22%2C+%22Nest%22%2C+%22TS%22%5D+%7D%2C;++%7B+frontend%3A+%5B%22React%22%2C+%22Next%22%2C+%22JS%22%2C+%22CSS%22%5D+%7D%2C;++%7B+database%3A+%5B%22MongoDB%22%2C+%22MySQL%22%2C+%22Postgres%22%5D+%7D%2C;++%7B+tools%3A+%5B%22Git%22%2C+%22GitHub%22%2C+%22Docker%22%2C+%22Postman%22%5D+%7D%2C;++%7B+learning%3A+%5B%22System+Design%22%2C+%22Cloud%22%2C+%22...%22%5D+%7D;%5D%3B;skills.push(newSkill())%3B;%20;%20" width="425" alt="Animated skills array code" />
               </a>
             </td>
           </tr>
