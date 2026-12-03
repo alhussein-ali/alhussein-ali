@@ -1,18 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0f2c,50:5b21b6,100:ec4899&height=270&section=header&text=Hi%2C%20I%27m%20Al%20Hussein%20Ali&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Full%20Stack%20Developer&descSize=26&descAlignY=58" alt="Hi, I'm Al Hussein Ali, Full Stack Developer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:4F46E5,100:06B6D4&height=120&section=header" alt="Header Wave" width="100%" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=F472B6&center=true&vCenter=true&width=900&height=50&lines=I%27m+a+Full+Stack+Developer;I+build+products+from+idea+to+production;I%27m+always+learning+new+technologies;I+solve+problems+with+clean+code;Let%27s+build+something+great+together" alt="Typing animation" /></a>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2800&pause=1000&color=0EA5E9&center=true&vCenter=true&width=820&height=48&lines=Hi%2C+I%27m+Al-Hussein+Ali+%F0%9F%91%8B;Full+Stack+Developer;I+build+products+from+idea+to+production;Always+learning+new+technologies;Let%27s+build+something+great+together" alt="Hi, I'm Al-Hussein Ali" />
+</a>
 
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/USERNAME?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-EC4899?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-4F46E5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/USERNAME?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
 
 </div>
-
-<br/>
 
 ## ✨ About me
 
@@ -25,7 +23,7 @@ I'm a **Full Stack Developer** who builds complete products from scratch: backen
 - 🧩 I solve problems and turn requirements into working software
 - 🤝 Open to collaborations and challenging projects
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:5b21b6,100:ec4899&height=3" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4F46E5,100:06B6D4&height=2" alt="" width="100%" />
 
 ## 💎 What I do
 
@@ -37,7 +35,7 @@ I'm a **Full Stack Developer** who builds complete products from scratch: backen
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:5b21b6,100:ec4899&height=3" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4F46E5,100:06B6D4&height=2" alt="" width="100%" />
 
 ## 🧰 The stack I master
 
@@ -45,11 +43,11 @@ I'm a **Full Stack Developer** who builds complete products from scratch: backen
 
 | 🖥️ Backend | 🎨 Frontend | 🗄️ Databases | 🔧 Tools |
 | :---: | :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,ts&theme=dark" alt="Backend" /> | <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind&theme=dark" alt="Frontend" /> | <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&theme=dark" alt="Databases" /> | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker&theme=dark" alt="Tools" /> |
+| <a href="https://nodejs.org/en/docs" target="_blank"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="42" alt="Node.js" /></a> <a href="https://expressjs.com/" target="_blank"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="42" alt="Express.js" /></a> <a href="https://docs.nestjs.com/" target="_blank"><img src="https://skillicons.dev/icons?i=nestjs&theme=dark" width="42" alt="NestJS" /></a> <a href="https://www.typescriptlang.org/docs/" target="_blank"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="42" alt="TypeScript" /></a> | <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="42" alt="HTML5" /></a> <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="42" alt="CSS3" /></a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="42" alt="JavaScript" /></a> <a href="https://react.dev/" target="_blank"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="42" alt="React" /></a> <a href="https://nextjs.org/docs" target="_blank"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="42" alt="Next.js" /></a> <a href="https://tailwindcss.com/docs" target="_blank"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="42" alt="Tailwind CSS" /></a> | <a href="https://www.mongodb.com/docs/" target="_blank"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="42" alt="MongoDB" /></a> <a href="https://dev.mysql.com/doc/" target="_blank"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="42" alt="MySQL" /></a> <a href="https://www.postgresql.org/docs/" target="_blank"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="42" alt="PostgreSQL" /></a> | <a href="https://git-scm.com/doc" target="_blank"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="42" alt="Git" /></a> <a href="https://docs.github.com/" target="_blank"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="42" alt="GitHub" /></a> <a href="https://code.visualstudio.com/docs" target="_blank"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="42" alt="VS Code" /></a> <a href="https://learning.postman.com/docs/" target="_blank"><img src="https://skillicons.dev/icons?i=postman&theme=dark" width="42" alt="Postman" /></a> <a href="https://docs.docker.com/" target="_blank"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="42" alt="Docker" /></a> |
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:5b21b6,100:ec4899&height=3" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4F46E5,100:06B6D4&height=2" alt="" width="100%" />
 
 ## 🧭 How I work
 
@@ -75,13 +73,13 @@ GITHUB STATS: enable later, when your account has more activity.
 Replace USERNAME and remove the comment markers.
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
-<img src="https://github-profile-trophy.vercel.app/?username=USERNAME&theme=onedark&no-frame=true&row=1&column=7" alt="Trophies" />
+<img src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img src="https://github-profile-trophy.vercel.app/?username=USERNAME&theme=tokyonight&no-frame=true&row=1&column=7" alt="Trophies" />
 </div>
 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,50:5b21b6,100:0a0f2c&height=150&section=footer&text=Always%20Learning&fontSize=30&fontColor=ffffff&animation=twinkling&fontAlignY=68" alt="footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4F46E5,100:0F172A&height=110&section=footer&text=Always%20Learning&fontSize=24&fontColor=ffffff&animation=twinkling&fontAlignY=68" alt="footer" width="100%" />
 
 </div>
