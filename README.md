@@ -102,7 +102,7 @@ I'm a **Full Stack Developer** who builds complete, end-to-end web products from
           <tr>
             <td>
               <a href="https://git.io/typing-svg">
-                <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2200&pause=1000&color=38BDF8&multiline=true&width=330&height=185&lines=const+skills+%3D+%5B;++%22Backend%22%2C+%22Frontend%22%2C;++%22Databases%22%2C+%22DevOps%22;%5D;%2F%2F+Always+learning+new+things;while+(coding)+%7B;++skills.push(newSkill());%7D" width="330" alt="Animated skills array code" />
+                <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=13&duration=1500&pause=1200&color=4ADE80&multiline=true&width=390&height=175&lines=const+skills+%3D+%5B;++%7B+backend%3A+%5B%22Node%22%2C+%22Express%22%2C+%22Nest%22%2C+%22TS%22%5D+%7D%2C;++%7B+frontend%3A+%5B%22React%22%2C+%22Next%22%2C+%22JS%22%2C+%22CSS%22%5D+%7D%2C;++%7B+database%3A+%5B%22MongoDB%22%2C+%22MySQL%22%2C+%22Postgres%22%5D+%7D%2C;++%7B+tools%3A+%5B%22Git%22%2C+%22GitHub%22%2C+%22Docker%22%2C+%22Postman%22%5D+%7D;%5D;skills.push(newSkill())+%7C" width="390" alt="Animated skills array code" />
               </a>
             </td>
           </tr>
