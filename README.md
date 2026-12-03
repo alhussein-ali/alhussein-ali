@@ -2,9 +2,18 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:4F46E5,100:06B6D4&height=115&section=header" alt="Header Wave" width="100%" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2800&pause=1000&color=0EA5E9&center=true&vCenter=true&width=750&height=46&lines=Hi%2C+I%27m+Al-Hussein+Ali+%F0%9F%91%8B;Full+Stack+Developer;Always+learning+about+new+things;Building+scalable+web+applications;Let%27s+build+something+great+together" width="750" alt="Hi, I'm Al-Hussein Ali" />
-</a>
+<div>
+  <a href="https://git.io/typing-svg">
+    <img valign="middle" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2000&pause=1000&color=0EA5E9&center=true&vCenter=true&repeat=false&width=420&height=48&lines=Hi%2C+I%27m+Al-Hussein+Ali" alt="Hi, I'm Al-Hussein Ali" />
+  </a>
+  <img valign="middle" src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="38" height="38" alt="👋" />
+</div>
+
+<div>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&height=40&lines=Full+Stack+Developer;Always+learning+about+new+things;Building+scalable+web+applications;Let%27s+build+something+great+together" alt="Full Stack Developer" />
+  </a>
+</div>
 
 <p>
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -106,7 +115,7 @@ I'm a **Full Stack Developer** who builds complete, end-to-end web products from
           <tr>
             <td>
               <a href="https://git.io/typing-svg">
-                <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=13&duration=1000&pause=0&color=39FF14&multiline=true&width=425&height=230&lines=const+skills+%3D+%5B;++%7B+backend%3A+%5B%22Node%22%2C+%22Express%22%2C+%22Nest%22%2C+%22TS%22%5D+%7D%2C;++%7B+frontend%3A+%5B%22React%22%2C+%22Next%22%2C+%22JS%22%2C+%22CSS%22%5D+%7D%2C;++%7B+database%3A+%5B%22MongoDB%22%2C+%22MySQL%22%2C+%22Postgres%22%5D+%7D%2C;++%7B+tools%3A+%5B%22Git%22%2C+%22GitHub%22%2C+%22Docker%22%2C+%22Postman%22%5D+%7D%2C;++%7B+learning%3A+%5B%22System+Design%22%2C+%22Cloud%22%2C+%22...%22%5D+%7D;%5D%3B;skills.push(newSkill())%3B;%20;%20" width="425" alt="Animated skills array code" />
+                <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=12&duration=900&pause=0&color=39FF14&multiline=true&width=460&height=225&lines=const+skills+%3D+%5B;++%7B+backend%3A+%5B%22Node%22%2C+%22Express%22%2C+%22Nest%22%2C+%22TS%22%5D+%7D%2C;++%7B+frontend%3A+%5B%22React%22%2C+%22Next%22%2C+%22JS%22%2C+%22CSS%22%5D+%7D%2C;++%7B+database%3A+%5B%22MongoDB%22%2C+%22MySQL%22%2C+%22Postgres%22%5D+%7D%2C;++%7B+tools%3A+%5B%22Git%22%2C+%22GitHub%22%2C+%22Docker%22%2C+%22Postman%22%5D+%7D%2C;++%7B+learning%3A+%5B%22System+Design%22%2C+%22Cloud%22%2C+%22...%22%5D+%7D;%5D%3B;const+addSkill+%3D+(tech)+%3D%3E+skills.at(-1).learning.push(tech)%3B;addSkill(%22GraphQL%22)%3B;%20" width="460" alt="Animated skills array code" />
               </a>
             </td>
           </tr>
