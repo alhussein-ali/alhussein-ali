@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:4F46E5,100:06B6D4&height=115&section=header" alt="Header Wave" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2800&pause=1000&color=0EA5E9&center=true&vCenter=true&width=750&height=46&lines=Hi%2C+I%27m+Al-Hussein+Ali+%F0%9F%91%8B;Full+Stack+Developer;Building+Scalable+Web+Applications;From+Clean+Architecture+to+Production;Let%27s+Build+Something+Great+Together" width="750" alt="Hi, I'm Al-Hussein Ali" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2800&pause=1000&color=0EA5E9&center=true&vCenter=true&width=750&height=46&lines=Hi%2C+I%27m+Al-Hussein+Ali+%F0%9F%91%8B;Full+Stack+Developer;Always+learning+about+new+things;Building+scalable+web+applications;Let%27s+build+something+great+together" width="750" alt="Hi, I'm Al-Hussein Ali" />
 </a>
 
 <p>
@@ -18,10 +18,10 @@
 
 I'm a **Full Stack Developer** who builds complete, end-to-end web products from scratch — covering backend architecture, modern frontend interfaces, database design, and deployment. I care deeply about writing clean, maintainable code and solving real-world problems.
 
-> 💡 **"Always learning new technologies, understanding how things work under the hood, and shipping better software every day."**
+> 💡 **"Always learning about new things, understanding how technologies work under the hood, and shipping better software every day."**
 
 - 🔭 **Currently building:** Full-stack web applications and scalable REST APIs
-- 🌱 **Currently exploring:** Advanced system design, cloud deployment, and performance optimization
+- 🌱 **Currently exploring:** New technologies, modern architectures, and performance optimization
 - 🧩 **Engineering mindset:** Turning complex requirements into reliable, user-friendly products
 - 🤝 **Open to:** Collaborations, open-source contributions, and challenging software projects
 
@@ -48,43 +48,17 @@ I'm a **Full Stack Developer** who builds complete, end-to-end web products from
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4F46E5,100:06B6D4&height=2" alt="" width="100%" />
 
-## 🚀 Featured Projects
-
-| 🌐 **Full-Stack E-Commerce Platform** | 📋 **Task & Workflow Manager** |
-| :--- | :--- |
-| Complete online store featuring product filtering, cart management, and responsive UI. | Productivity web app for organizing daily tasks, schedules, and progress tracking. |
-| `React` • `Node.js` • `Express` • `MongoDB` | `Next.js` • `TypeScript` • `PostgreSQL` • `Tailwind` |
-| [🔗 Live Demo](https://github.com/USERNAME) &nbsp;•&nbsp; [💻 Source Code](https://github.com/USERNAME) | [🔗 Live Demo](https://github.com/USERNAME) &nbsp;•&nbsp; [💻 Source Code](https://github.com/USERNAME) |
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4F46E5,100:06B6D4&height=2" alt="" width="100%" />
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&bg_color=0F172A&title_color=0EA5E9&icon_color=06B6D4&text_color=E2E8F0&hide_border=true" height="165" alt="GitHub Stats" />
-<img src="https://streak-stats.demolab.com/?user=USERNAME&background=0F172A&ring=06B6D4&fire=0EA5E9&currStreakLabel=0EA5E9&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&hide_border=true" height="165" alt="GitHub Streak" />
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&bg_color=0F172A&title_color=0EA5E9&text_color=E2E8F0&hide_border=true" height="150" alt="Top Languages" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4F46E5,100:06B6D4&height=2" alt="" width="100%" />
-
 ## 🧭 How I Work
 
 | 📘 **1. Learn Deeply** | 🔨 **2. Build for Real** | 🚢 **3. Ship & Iterate** |
 | :--- | :--- | :--- |
 | Understand *why* every tool exists before using it. | Turn every concept into a working, tested project. | Deploy to production, monitor, and keep improving. |
 
-<!--
-FREELANCE SECTION: enable when ready.
-## 💼 Work With Me
-Need a full-stack web application or REST API built from idea to production?
-📩 Reach out via LinkedIn or Email.
--->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4F46E5,100:06B6D4&height=2" alt="" width="100%" />
+
+## 🤝 Let's Connect
+
+Whether you want to collaborate on a project, discuss software engineering, or just say hi — feel free to reach out via **LinkedIn** or **Email** using the buttons at the top!
 
 <div align="center">
 
