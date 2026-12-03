@@ -2,9 +2,12 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:4F46E5,100:06B6D4&height=115&section=header" alt="Header Wave" width="100%" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2800&pause=1000&color=0EA5E9&center=true&vCenter=true&width=750&height=46&lines=Hi%2C+I%27m+Al-Hussein+Ali+%F0%9F%91%8B;Full+Stack+Developer;Always+learning+about+new+things;Building+scalable+web+applications;Let%27s+build+something+great+together" width="750" alt="Hi, I'm Al-Hussein Ali" />
-</a>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img valign="middle" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=1000&color=0EA5E9&center=true&vCenter=true&width=570&height=46&lines=Hi%2C+I%27m+Al-Hussein+Ali;Full+Stack+Developer;Always+learning+about+new+things;Building+scalable+web+applications;Let%27s+build+something+great+together" alt="Hi, I'm Al-Hussein Ali" />
+  </a>
+  <img valign="middle" src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="38" height="38" alt="👋" />
+</p>
 
 <p>
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
