@@ -58,6 +58,21 @@ I'm a **Full Stack Developer** who builds complete, end-to-end web products from
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4F46E5,100:06B6D4&height=2" alt="" width="100%" />
 
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&bg_color=0F172A&title_color=0EA5E9&icon_color=06B6D4&text_color=E2E8F0&hide_border=true" height="165" alt="GitHub Stats" />
+<img src="https://streak-stats.demolab.com/?user=USERNAME&background=0F172A&ring=06B6D4&fire=0EA5E9&currStreakLabel=0EA5E9&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&hide_border=true" height="165" alt="GitHub Streak" />
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&bg_color=0F172A&title_color=0EA5E9&text_color=E2E8F0&hide_border=true" height="150" alt="Top Languages" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4F46E5,100:06B6D4&height=2" alt="" width="100%" />
+
 ## 🧭 How I Work
 
 | 📘 **1. Learn Deeply** | 🔨 **2. Build for Real** | 🚢 **3. Ship & Iterate** |
@@ -69,14 +84,6 @@ FREELANCE SECTION: enable when ready.
 ## 💼 Work With Me
 Need a full-stack web application or REST API built from idea to production?
 📩 Reach out via LinkedIn or Email.
--->
-
-<!--
-GITHUB STATS: replace USERNAME and remove comment markers when ready.
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=USERNAME&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Streak" />
-</div>
 -->
 
 <div align="center">
